@@ -6,7 +6,7 @@
 // @icon https://cdn.myanonamouse.net/imagebucket/204586/MouseyIcon.png
 // @run-at       document-finish
 // @match        https://www.myanonamouse.net/snatch_summary.php
-// @version 0.0.2
+// @version 0.0.3
 // @license MIT
 // @homepage     https://github.com/TheRealHumdinger/MAMBookmarkSnatched
 // @downloadURL https://github.com/TheRealHumdinger/MAMBookmarkSnatched/raw/main/BookmarkSnatched.user.js
@@ -28,6 +28,10 @@
 // Try not to mess with the pause too much, I don't want to upset the sysops.
 
 // After doing this you can search your snatched via bookmarks like you would any other torrent
+
+alert('WARNING!!!! The Bookmark Snatched script might, actually, violate some of the new UserScript rules since it calls functions directly, rather than through an API call (which does not actually exist for bookmarking).  You have been warned!!');
+alert('For this reason and since the new Search includes the ability to search by snatched, it is now retired. If you are still using it, you are encouraged to no longer do so. If you wish to ignore the initial warning you can always manually remove the alerts as well as the return from lines 32-34.');
+return;
 
 var brElement = document.createElement('br');
 var bookmarkUnsatSpan = document.createElement('span');
